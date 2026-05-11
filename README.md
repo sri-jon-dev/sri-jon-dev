@@ -45,7 +45,7 @@ I build scalable backend systems, modern web applications, and performance-focus
 
 ---
 
-# 📌 Featured Projects
+<!-- # 📌 Featured Projects
 
 ## 🔹 Project Name One
 ### Full Stack Web Application
@@ -73,7 +73,7 @@ I build scalable backend systems, modern web applications, and performance-focus
 - Performance optimization & monitoring
 
 ---
-
+-->
 # 📊 GitHub Analytics
 
 <p align="center">
@@ -118,49 +118,12 @@ I build scalable backend systems, modern web applications, and performance-focus
 
 # ⚡ Developer Philosophy
 
-```javascript
 const developer = {
-  name: "Srijon",
-  username: "sri-jon-dev",
-  role: "Full Stack Developer & Backend Engineer",
-
-  code: [
-    "JavaScript",
-    "TypeScript",
-    "Python"
-  ],
-
-  architecture: [
-    "REST APIs",
-    "Microservices",
-    "System Design"
-  ],
-
-  technologies: {
-    frontend: [
-      "React",
-      "Next.js",
-      "Tailwind CSS"
-    ],
-
-    backend: [
-      "Node.js",
-      "Express",
-      "NestJS"
-    ],
-
-    databases: [
-      "PostgreSQL",
-      "MongoDB",
-      "Redis"
-    ],
-
-    devops: [
-      "Docker",
-      "AWS",
-      "GitHub Actions"
-    ]
-  },
-
-  currentFocus: "Building scalable and high-performance applications"
+  name: "John Doe",
+  role: "Backend Engineer",
+  languages: ["JavaScript", "TypeScript", "Go"],
+  backend: ["Node.js", "NestJS", "Express"],
+  databases: ["PostgreSQL", "MongoDB", "Redis"],
+  devops: ["Docker", "AWS"],
+  currentlyLearning: "Kubernetes & System Design"
 };
