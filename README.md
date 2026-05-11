@@ -17,7 +17,7 @@ I build scalable backend systems, modern web applications, and performance-focus
 - 🌱 Currently learning Cloud Infrastructure & System Design
 - 🔥 Passionate about clean code, performance optimization, and developer experience
 - 🧠 Interested in distributed systems & backend scalability
-- 📫 Reach me at: **your.email@example.com**
+- 📫 Reach me at: **dev.srijon55@gmail.com**
 
 ---
 
