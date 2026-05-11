@@ -118,9 +118,10 @@ I build scalable backend systems, modern web applications, and performance-focus
 
 # ⚡ Developer Philosophy
 
+```javascript
 const developer = {
-  name: "John Doe",
-  role: "Backend Engineer",
+  name: "Srijon",
+  role: "Full Stack Developer & Backend Engineer",
   languages: ["JavaScript", "TypeScript", "Go"],
   backend: ["Node.js", "NestJS", "Express"],
   databases: ["PostgreSQL", "MongoDB", "Redis"],
