@@ -77,13 +77,13 @@ I build scalable backend systems, modern web applications, and performance-focus
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sri-jon-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
   
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sri-jon-dev&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sri-jon-dev&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -101,12 +101,12 @@ I build scalable backend systems, modern web applications, and performance-focus
 # 🌐 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/your-profile" target="blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+<a href="https://github.com/sri-jon-dev" target="blank">
+<img src="https://skillicons.dev/icons?i=github" height="40" />
 </a>
 
-<a href="https://github.com/your-username" target="blank">
-<img src="https://skillicons.dev/icons?i=github" height="40" />
+<a href="https://linkedin.com/in/your-profile" target="blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 
 <a href="https://twitter.com/yourhandle" target="blank">
@@ -120,15 +120,47 @@ I build scalable backend systems, modern web applications, and performance-focus
 
 ```javascript
 const developer = {
-  name: "Your Name",
+  name: "Srijon",
+  username: "sri-jon-dev",
   role: "Full Stack Developer & Backend Engineer",
-  code: ["JavaScript", "TypeScript", "Python"],
-  architecture: ["REST APIs", "Microservices", "System Design"],
+
+  code: [
+    "JavaScript",
+    "TypeScript",
+    "Python"
+  ],
+
+  architecture: [
+    "REST APIs",
+    "Microservices",
+    "System Design"
+  ],
+
   technologies: {
-    frontend: ["React", "Next.js", "Tailwind CSS"],
-    backend: ["Node.js", "Express", "NestJS"],
-    database: ["PostgreSQL", "MongoDB", "Redis"],
-    devops: ["Docker", "AWS", "GitHub Actions"]
+    frontend: [
+      "React",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+
+    backend: [
+      "Node.js",
+      "Express",
+      "NestJS"
+    ],
+
+    databases: [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis"
+    ],
+
+    devops: [
+      "Docker",
+      "AWS",
+      "GitHub Actions"
+    ]
   },
+
   currentFocus: "Building scalable and high-performance applications"
 };
